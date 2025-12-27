@@ -1,0 +1,21 @@
+﻿@model ProfileViewModel
+
+<h2>@Model.Username's Profile</h2>
+
+<h3>Skills</h3>
+<ul>
+    @foreach (var skill in Model.Skills)
+    {
+        <li>@skill</li>
+    }
+</ul>
+
+<h3>Add Skill</h3>
+<form asp-action="AddSkill">
+    <div class="form-group">
+        <label asp-for="Skills"></label>
+        <input asp-for="Skills" class="form-control" />
+        <span asp-validation-for="Skills" class="text-danger"></span>
+    </div>
+    <button type="submit" class="btn btn-primary">Add Skill</button>
+</form>

@@ -1,0 +1,359 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\ExpenseTracker\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4171F571-4579-4D51-B0FC-7541FBBE017A}|ExpenseTracker\\ExpenseTracker.csproj|c:\\users\\sanjana\\desktop\\btech\\internships\\pi-control\\expensetracker\\expensetracker\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4171F571-4579-4D51-B0FC-7541FBBE017A}|ExpenseTracker\\ExpenseTracker.csproj|solutionrelative:expensetracker\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4171F571-4579-4D51-B0FC-7541FBBE017A}|ExpenseTracker\\ExpenseTracker.csproj|c:\\users\\sanjana\\desktop\\btech\\internships\\pi-control\\expensetracker\\expensetracker\\views\\category\\addoredit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4171F571-4579-4D51-B0FC-7541FBBE017A}|ExpenseTracker\\ExpenseTracker.csproj|solutionrelative:expensetracker\\views\\category\\addoredit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4171F571-4579-4D51-B0FC-7541FBBE017A}|ExpenseTracker\\ExpenseTracker.csproj|c:\\users\\sanjana\\desktop\\btech\\internships\\pi-control\\expensetracker\\expensetracker\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{4171F571-4579-4D51-B0FC-7541FBBE017A}|ExpenseTracker\\ExpenseTracker.csproj|solutionrelative:expensetracker\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4171F571-4579-4D51-B0FC-7541FBBE017A}|ExpenseTracker\\ExpenseTracker.csproj|c:\\users\\sanjana\\desktop\\btech\\internships\\pi-control\\expensetracker\\expensetracker\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4171F571-4579-4D51-B0FC-7541FBBE017A}|ExpenseTracker\\ExpenseTracker.csproj|solutionrelative:expensetracker\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4171F571-4579-4D51-B0FC-7541FBBE017A}|ExpenseTracker\\ExpenseTracker.csproj|c:\\users\\sanjana\\desktop\\btech\\internships\\pi-control\\expensetracker\\expensetracker\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4171F571-4579-4D51-B0FC-7541FBBE017A}|ExpenseTracker\\ExpenseTracker.csproj|solutionrelative:expensetracker\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4171F571-4579-4D51-B0FC-7541FBBE017A}|ExpenseTracker\\ExpenseTracker.csproj|c:\\users\\sanjana\\desktop\\btech\\internships\\pi-control\\expensetracker\\expensetracker\\controllers\\transactioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4171F571-4579-4D51-B0FC-7541FBBE017A}|ExpenseTracker\\ExpenseTracker.csproj|solutionrelative:expensetracker\\controllers\\transactioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4171F571-4579-4D51-B0FC-7541FBBE017A}|ExpenseTracker\\ExpenseTracker.csproj|c:\\users\\sanjana\\desktop\\btech\\internships\\pi-control\\expensetracker\\expensetracker\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4171F571-4579-4D51-B0FC-7541FBBE017A}|ExpenseTracker\\ExpenseTracker.csproj|solutionrelative:expensetracker\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4171F571-4579-4D51-B0FC-7541FBBE017A}|ExpenseTracker\\ExpenseTracker.csproj|c:\\users\\sanjana\\desktop\\btech\\internships\\pi-control\\expensetracker\\expensetracker\\migrations\\20240901044525_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4171F571-4579-4D51-B0FC-7541FBBE017A}|ExpenseTracker\\ExpenseTracker.csproj|solutionrelative:expensetracker\\migrations\\20240901044525_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4171F571-4579-4D51-B0FC-7541FBBE017A}|ExpenseTracker\\ExpenseTracker.csproj|c:\\users\\sanjana\\desktop\\btech\\internships\\pi-control\\expensetracker\\expensetracker\\models\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4171F571-4579-4D51-B0FC-7541FBBE017A}|ExpenseTracker\\ExpenseTracker.csproj|solutionrelative:expensetracker\\models\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4171F571-4579-4D51-B0FC-7541FBBE017A}|ExpenseTracker\\ExpenseTracker.csproj|c:\\users\\sanjana\\desktop\\btech\\internships\\pi-control\\expensetracker\\expensetracker\\models\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4171F571-4579-4D51-B0FC-7541FBBE017A}|ExpenseTracker\\ExpenseTracker.csproj|solutionrelative:expensetracker\\models\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4171F571-4579-4D51-B0FC-7541FBBE017A}|ExpenseTracker\\ExpenseTracker.csproj|c:\\users\\sanjana\\desktop\\btech\\internships\\pi-control\\expensetracker\\expensetracker\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4171F571-4579-4D51-B0FC-7541FBBE017A}|ExpenseTracker\\ExpenseTracker.csproj|solutionrelative:expensetracker\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4171F571-4579-4D51-B0FC-7541FBBE017A}|ExpenseTracker\\ExpenseTracker.csproj|c:\\users\\sanjana\\desktop\\btech\\internships\\pi-control\\expensetracker\\expensetracker\\views\\transaction\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4171F571-4579-4D51-B0FC-7541FBBE017A}|ExpenseTracker\\ExpenseTracker.csproj|solutionrelative:expensetracker\\views\\transaction\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4171F571-4579-4D51-B0FC-7541FBBE017A}|ExpenseTracker\\ExpenseTracker.csproj|c:\\users\\sanjana\\desktop\\btech\\internships\\pi-control\\expensetracker\\expensetracker\\views\\shared\\_sidebar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4171F571-4579-4D51-B0FC-7541FBBE017A}|ExpenseTracker\\ExpenseTracker.csproj|solutionrelative:expensetracker\\views\\shared\\_sidebar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4171F571-4579-4D51-B0FC-7541FBBE017A}|ExpenseTracker\\ExpenseTracker.csproj|c:\\users\\sanjana\\desktop\\btech\\internships\\pi-control\\expensetracker\\expensetracker\\views\\transaction\\addoredit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4171F571-4579-4D51-B0FC-7541FBBE017A}|ExpenseTracker\\ExpenseTracker.csproj|solutionrelative:expensetracker\\views\\transaction\\addoredit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4171F571-4579-4D51-B0FC-7541FBBE017A}|ExpenseTracker\\ExpenseTracker.csproj|c:\\users\\sanjana\\desktop\\btech\\internships\\pi-control\\expensetracker\\expensetracker\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4171F571-4579-4D51-B0FC-7541FBBE017A}|ExpenseTracker\\ExpenseTracker.csproj|solutionrelative:expensetracker\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4171F571-4579-4D51-B0FC-7541FBBE017A}|ExpenseTracker\\ExpenseTracker.csproj|c:\\users\\sanjana\\desktop\\btech\\internships\\pi-control\\expensetracker\\expensetracker\\views\\category\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4171F571-4579-4D51-B0FC-7541FBBE017A}|ExpenseTracker\\ExpenseTracker.csproj|solutionrelative:expensetracker\\views\\category\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4171F571-4579-4D51-B0FC-7541FBBE017A}|ExpenseTracker\\ExpenseTracker.csproj|c:\\users\\sanjana\\desktop\\btech\\internships\\pi-control\\expensetracker\\expensetracker\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4171F571-4579-4D51-B0FC-7541FBBE017A}|ExpenseTracker\\ExpenseTracker.csproj|solutionrelative:expensetracker\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4171F571-4579-4D51-B0FC-7541FBBE017A}|ExpenseTracker\\ExpenseTracker.csproj|c:\\users\\sanjana\\desktop\\btech\\internships\\pi-control\\expensetracker\\expensetracker\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{4171F571-4579-4D51-B0FC-7541FBBE017A}|ExpenseTracker\\ExpenseTracker.csproj|solutionrelative:expensetracker\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4171F571-4579-4D51-B0FC-7541FBBE017A}|ExpenseTracker\\ExpenseTracker.csproj|c:\\users\\sanjana\\desktop\\btech\\internships\\pi-control\\expensetracker\\expensetracker\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4171F571-4579-4D51-B0FC-7541FBBE017A}|ExpenseTracker\\ExpenseTracker.csproj|solutionrelative:expensetracker\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4171F571-4579-4D51-B0FC-7541FBBE017A}|ExpenseTracker\\ExpenseTracker.csproj|c:\\users\\sanjana\\desktop\\btech\\internships\\pi-control\\expensetracker\\expensetracker\\views\\category\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4171F571-4579-4D51-B0FC-7541FBBE017A}|ExpenseTracker\\ExpenseTracker.csproj|solutionrelative:expensetracker\\views\\category\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4171F571-4579-4D51-B0FC-7541FBBE017A}|ExpenseTracker\\ExpenseTracker.csproj|c:\\users\\sanjana\\desktop\\btech\\internships\\pi-control\\expensetracker\\expensetracker\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4171F571-4579-4D51-B0FC-7541FBBE017A}|ExpenseTracker\\ExpenseTracker.csproj|solutionrelative:expensetracker\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\ExpenseTracker\\ExpenseTracker\\appsettings.json",
+              "RelativeDocumentMoniker": "ExpenseTracker\\appsettings.json",
+              "ToolTip": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\ExpenseTracker\\ExpenseTracker\\appsettings.json",
+              "RelativeToolTip": "ExpenseTracker\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2024-09-01T15:49:45.635Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DashBoardController.cs",
+              "DocumentMoniker": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\ExpenseTracker\\ExpenseTracker\\Controllers\\DashBoardController.cs",
+              "RelativeDocumentMoniker": "ExpenseTracker\\Controllers\\DashBoardController.cs",
+              "ToolTip": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\ExpenseTracker\\ExpenseTracker\\Controllers\\DashBoardController.cs",
+              "RelativeToolTip": "ExpenseTracker\\Controllers\\DashBoardController.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAUwBMAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-01T13:02:42.441Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\ExpenseTracker\\ExpenseTracker\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "ExpenseTracker\\Models\\Category.cs",
+              "ToolTip": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\ExpenseTracker\\ExpenseTracker\\Models\\Category.cs",
+              "RelativeToolTip": "ExpenseTracker\\Models\\Category.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAswAsAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-01T00:56:49.309Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Transaction.cs",
+              "DocumentMoniker": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\ExpenseTracker\\ExpenseTracker\\Models\\Transaction.cs",
+              "RelativeDocumentMoniker": "ExpenseTracker\\Models\\Transaction.cs",
+              "ToolTip": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\ExpenseTracker\\ExpenseTracker\\Models\\Transaction.cs",
+              "RelativeToolTip": "ExpenseTracker\\Models\\Transaction.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-01T01:01:48.282Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CategoryController.cs",
+              "DocumentMoniker": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\ExpenseTracker\\ExpenseTracker\\Controllers\\CategoryController.cs",
+              "RelativeDocumentMoniker": "ExpenseTracker\\Controllers\\CategoryController.cs",
+              "ToolTip": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\ExpenseTracker\\ExpenseTracker\\Controllers\\CategoryController.cs",
+              "RelativeToolTip": "ExpenseTracker\\Controllers\\CategoryController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-01T04:52:56.52Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TransactionController.cs",
+              "DocumentMoniker": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\ExpenseTracker\\ExpenseTracker\\Controllers\\TransactionController.cs",
+              "RelativeDocumentMoniker": "ExpenseTracker\\Controllers\\TransactionController.cs",
+              "ToolTip": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\ExpenseTracker\\ExpenseTracker\\Controllers\\TransactionController.cs",
+              "RelativeToolTip": "ExpenseTracker\\Controllers\\TransactionController.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAgwE0AAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-01T11:52:58.407Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AddOrEdit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\ExpenseTracker\\ExpenseTracker\\Views\\Category\\AddOrEdit.cshtml",
+              "RelativeDocumentMoniker": "ExpenseTracker\\Views\\Category\\AddOrEdit.cshtml",
+              "ToolTip": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\ExpenseTracker\\ExpenseTracker\\Views\\Category\\AddOrEdit.cshtml",
+              "RelativeToolTip": "ExpenseTracker\\Views\\Category\\AddOrEdit.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAgwAsAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-09-01T05:06:14.271Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\ExpenseTracker\\ExpenseTracker\\Views\\DashBoard\\Index.cshtml",
+              "RelativeDocumentMoniker": "ExpenseTracker\\Views\\DashBoard\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\ExpenseTracker\\ExpenseTracker\\Views\\DashBoard\\Index.cshtml",
+              "RelativeToolTip": "ExpenseTracker\\Views\\DashBoard\\Index.cshtml",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAAwBEAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-09-01T13:03:40.186Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "20240901044525_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\ExpenseTracker\\ExpenseTracker\\Migrations\\20240901044525_InitialCreate.cs",
+              "RelativeDocumentMoniker": "ExpenseTracker\\Migrations\\20240901044525_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\ExpenseTracker\\ExpenseTracker\\Migrations\\20240901044525_InitialCreate.cs",
+              "RelativeToolTip": "ExpenseTracker\\Migrations\\20240901044525_InitialCreate.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAcwA8AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-01T15:46:19.284Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\ExpenseTracker\\ExpenseTracker\\Program.cs",
+              "RelativeDocumentMoniker": "ExpenseTracker\\Program.cs",
+              "ToolTip": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\ExpenseTracker\\ExpenseTracker\\Program.cs",
+              "RelativeToolTip": "ExpenseTracker\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAQwA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-01T04:34:08.984Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\ExpenseTracker\\ExpenseTracker\\Views\\Transaction\\Index.cshtml",
+              "RelativeDocumentMoniker": "ExpenseTracker\\Views\\Transaction\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\ExpenseTracker\\ExpenseTracker\\Views\\Transaction\\Index.cshtml",
+              "RelativeToolTip": "ExpenseTracker\\Views\\Transaction\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-09-01T11:57:50.839Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "_SideBar.cshtml",
+              "DocumentMoniker": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\ExpenseTracker\\ExpenseTracker\\Views\\Shared\\_SideBar.cshtml",
+              "RelativeDocumentMoniker": "ExpenseTracker\\Views\\Shared\\_SideBar.cshtml",
+              "ToolTip": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\ExpenseTracker\\ExpenseTracker\\Views\\Shared\\_SideBar.cshtml",
+              "RelativeToolTip": "ExpenseTracker\\Views\\Shared\\_SideBar.cshtml",
+              "ViewState": "AgIAABAAAAAAAAAAAAAmwCQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-09-01T13:10:08.282Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\ExpenseTracker\\ExpenseTracker\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "ExpenseTracker\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\ExpenseTracker\\ExpenseTracker\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "ExpenseTracker\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAGUAAAAAAAAAAAAAwGwAAAB+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-09-01T05:02:59.035Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\ExpenseTracker\\ExpenseTracker\\Models\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "ExpenseTracker\\Models\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\ExpenseTracker\\ExpenseTracker\\Models\\ApplicationDbContext.cs",
+              "RelativeToolTip": "ExpenseTracker\\Models\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-01T01:11:33.5Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AddOrEdit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\ExpenseTracker\\ExpenseTracker\\Views\\Transaction\\AddOrEdit.cshtml",
+              "RelativeDocumentMoniker": "ExpenseTracker\\Views\\Transaction\\AddOrEdit.cshtml",
+              "ToolTip": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\ExpenseTracker\\ExpenseTracker\\Views\\Transaction\\AddOrEdit.cshtml",
+              "RelativeToolTip": "ExpenseTracker\\Views\\Transaction\\AddOrEdit.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAwwBUAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-09-01T12:00:04.102Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\ExpenseTracker\\ExpenseTracker\\Views\\Category\\Index.cshtml",
+              "RelativeDocumentMoniker": "ExpenseTracker\\Views\\Category\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\ExpenseTracker\\ExpenseTracker\\Views\\Category\\Index.cshtml",
+              "RelativeToolTip": "ExpenseTracker\\Views\\Category\\Index.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAgwB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-09-01T04:55:48.793Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\ExpenseTracker\\ExpenseTracker\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "ExpenseTracker\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\ExpenseTracker\\ExpenseTracker\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "ExpenseTracker\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-09-01T11:13:57.559Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\ExpenseTracker\\ExpenseTracker\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "ExpenseTracker\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\ExpenseTracker\\ExpenseTracker\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "ExpenseTracker\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAALsAAAAAAAAAAAAYwLABAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2024-09-01T05:15:42.126Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\ExpenseTracker\\ExpenseTracker\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "ExpenseTracker\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\ExpenseTracker\\ExpenseTracker\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "ExpenseTracker\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-09-01T13:12:30.634Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\ExpenseTracker\\ExpenseTracker\\Views\\Category\\Edit.cshtml",
+              "RelativeDocumentMoniker": "ExpenseTracker\\Views\\Category\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\ExpenseTracker\\ExpenseTracker\\Views\\Category\\Edit.cshtml",
+              "RelativeToolTip": "ExpenseTracker\\Views\\Category\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-09-01T06:13:07.249Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\ExpenseTracker\\ExpenseTracker\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "ExpenseTracker\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\ExpenseTracker\\ExpenseTracker\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "ExpenseTracker\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-09-01T05:02:48.46Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

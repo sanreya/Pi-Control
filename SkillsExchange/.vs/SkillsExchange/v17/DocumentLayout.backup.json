@@ -1,0 +1,478 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\SkillsExchange\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AF2C7BDC-D0FA-4004-9DCF-A6CD13FBEB14}|SkillsExchange\\SkillsExchange.csproj|c:\\users\\sanjana\\desktop\\btech\\internships\\pi-control\\skillsexchange\\skillsexchange\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF2C7BDC-D0FA-4004-9DCF-A6CD13FBEB14}|SkillsExchange\\SkillsExchange.csproj|solutionrelative:skillsexchange\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF2C7BDC-D0FA-4004-9DCF-A6CD13FBEB14}|SkillsExchange\\SkillsExchange.csproj|c:\\users\\sanjana\\desktop\\btech\\internships\\pi-control\\skillsexchange\\skillsexchange\\models\\skill.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF2C7BDC-D0FA-4004-9DCF-A6CD13FBEB14}|SkillsExchange\\SkillsExchange.csproj|solutionrelative:skillsexchange\\models\\skill.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF2C7BDC-D0FA-4004-9DCF-A6CD13FBEB14}|SkillsExchange\\SkillsExchange.csproj|c:\\users\\sanjana\\desktop\\btech\\internships\\pi-control\\skillsexchange\\skillsexchange\\viewmodels\\userviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF2C7BDC-D0FA-4004-9DCF-A6CD13FBEB14}|SkillsExchange\\SkillsExchange.csproj|solutionrelative:skillsexchange\\viewmodels\\userviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF2C7BDC-D0FA-4004-9DCF-A6CD13FBEB14}|SkillsExchange\\SkillsExchange.csproj|c:\\users\\sanjana\\desktop\\btech\\internships\\pi-control\\skillsexchange\\skillsexchange\\viewmodels\\searchviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF2C7BDC-D0FA-4004-9DCF-A6CD13FBEB14}|SkillsExchange\\SkillsExchange.csproj|solutionrelative:skillsexchange\\viewmodels\\searchviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF2C7BDC-D0FA-4004-9DCF-A6CD13FBEB14}|SkillsExchange\\SkillsExchange.csproj|c:\\users\\sanjana\\desktop\\btech\\internships\\pi-control\\skillsexchange\\skillsexchange\\viewmodels\\requestviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF2C7BDC-D0FA-4004-9DCF-A6CD13FBEB14}|SkillsExchange\\SkillsExchange.csproj|solutionrelative:skillsexchange\\viewmodels\\requestviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF2C7BDC-D0FA-4004-9DCF-A6CD13FBEB14}|SkillsExchange\\SkillsExchange.csproj|c:\\users\\sanjana\\desktop\\btech\\internships\\pi-control\\skillsexchange\\skillsexchange\\viewmodels\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF2C7BDC-D0FA-4004-9DCF-A6CD13FBEB14}|SkillsExchange\\SkillsExchange.csproj|solutionrelative:skillsexchange\\viewmodels\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF2C7BDC-D0FA-4004-9DCF-A6CD13FBEB14}|SkillsExchange\\SkillsExchange.csproj|c:\\users\\sanjana\\desktop\\btech\\internships\\pi-control\\skillsexchange\\skillsexchange\\viewmodels\\profileviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF2C7BDC-D0FA-4004-9DCF-A6CD13FBEB14}|SkillsExchange\\SkillsExchange.csproj|solutionrelative:skillsexchange\\viewmodels\\profileviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF2C7BDC-D0FA-4004-9DCF-A6CD13FBEB14}|SkillsExchange\\SkillsExchange.csproj|c:\\users\\sanjana\\desktop\\btech\\internships\\pi-control\\skillsexchange\\skillsexchange\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF2C7BDC-D0FA-4004-9DCF-A6CD13FBEB14}|SkillsExchange\\SkillsExchange.csproj|solutionrelative:skillsexchange\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF2C7BDC-D0FA-4004-9DCF-A6CD13FBEB14}|SkillsExchange\\SkillsExchange.csproj|c:\\users\\sanjana\\desktop\\btech\\internships\\pi-control\\skillsexchange\\skillsexchange\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF2C7BDC-D0FA-4004-9DCF-A6CD13FBEB14}|SkillsExchange\\SkillsExchange.csproj|solutionrelative:skillsexchange\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF2C7BDC-D0FA-4004-9DCF-A6CD13FBEB14}|SkillsExchange\\SkillsExchange.csproj|c:\\users\\sanjana\\desktop\\btech\\internships\\pi-control\\skillsexchange\\skillsexchange\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF2C7BDC-D0FA-4004-9DCF-A6CD13FBEB14}|SkillsExchange\\SkillsExchange.csproj|solutionrelative:skillsexchange\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF2C7BDC-D0FA-4004-9DCF-A6CD13FBEB14}|SkillsExchange\\SkillsExchange.csproj|c:\\users\\sanjana\\desktop\\btech\\internships\\pi-control\\skillsexchange\\skillsexchange\\models\\skillrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF2C7BDC-D0FA-4004-9DCF-A6CD13FBEB14}|SkillsExchange\\SkillsExchange.csproj|solutionrelative:skillsexchange\\models\\skillrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF2C7BDC-D0FA-4004-9DCF-A6CD13FBEB14}|SkillsExchange\\SkillsExchange.csproj|c:\\users\\sanjana\\desktop\\btech\\internships\\pi-control\\skillsexchange\\skillsexchange\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF2C7BDC-D0FA-4004-9DCF-A6CD13FBEB14}|SkillsExchange\\SkillsExchange.csproj|solutionrelative:skillsexchange\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF2C7BDC-D0FA-4004-9DCF-A6CD13FBEB14}|SkillsExchange\\SkillsExchange.csproj|c:\\users\\sanjana\\desktop\\btech\\internships\\pi-control\\skillsexchange\\skillsexchange\\views\\account\\request.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AF2C7BDC-D0FA-4004-9DCF-A6CD13FBEB14}|SkillsExchange\\SkillsExchange.csproj|solutionrelative:skillsexchange\\views\\account\\request.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF2C7BDC-D0FA-4004-9DCF-A6CD13FBEB14}|SkillsExchange\\SkillsExchange.csproj|c:\\users\\sanjana\\desktop\\btech\\internships\\pi-control\\skillsexchange\\skillsexchange\\views\\account\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AF2C7BDC-D0FA-4004-9DCF-A6CD13FBEB14}|SkillsExchange\\SkillsExchange.csproj|solutionrelative:skillsexchange\\views\\account\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF2C7BDC-D0FA-4004-9DCF-A6CD13FBEB14}|SkillsExchange\\SkillsExchange.csproj|c:\\users\\sanjana\\desktop\\btech\\internships\\pi-control\\skillsexchange\\skillsexchange\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{AF2C7BDC-D0FA-4004-9DCF-A6CD13FBEB14}|SkillsExchange\\SkillsExchange.csproj|solutionrelative:skillsexchange\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF2C7BDC-D0FA-4004-9DCF-A6CD13FBEB14}|SkillsExchange\\SkillsExchange.csproj|c:\\users\\sanjana\\desktop\\btech\\internships\\pi-control\\skillsexchange\\skillsexchange\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AF2C7BDC-D0FA-4004-9DCF-A6CD13FBEB14}|SkillsExchange\\SkillsExchange.csproj|solutionrelative:skillsexchange\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF2C7BDC-D0FA-4004-9DCF-A6CD13FBEB14}|SkillsExchange\\SkillsExchange.csproj|c:\\users\\sanjana\\desktop\\btech\\internships\\pi-control\\skillsexchange\\skillsexchange\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AF2C7BDC-D0FA-4004-9DCF-A6CD13FBEB14}|SkillsExchange\\SkillsExchange.csproj|solutionrelative:skillsexchange\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF2C7BDC-D0FA-4004-9DCF-A6CD13FBEB14}|SkillsExchange\\SkillsExchange.csproj|c:\\users\\sanjana\\desktop\\btech\\internships\\pi-control\\skillsexchange\\skillsexchange\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AF2C7BDC-D0FA-4004-9DCF-A6CD13FBEB14}|SkillsExchange\\SkillsExchange.csproj|solutionrelative:skillsexchange\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF2C7BDC-D0FA-4004-9DCF-A6CD13FBEB14}|SkillsExchange\\SkillsExchange.csproj|c:\\users\\sanjana\\desktop\\btech\\internships\\pi-control\\skillsexchange\\skillsexchange\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF2C7BDC-D0FA-4004-9DCF-A6CD13FBEB14}|SkillsExchange\\SkillsExchange.csproj|solutionrelative:skillsexchange\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF2C7BDC-D0FA-4004-9DCF-A6CD13FBEB14}|SkillsExchange\\SkillsExchange.csproj|c:\\users\\sanjana\\desktop\\btech\\internships\\pi-control\\skillsexchange\\skillsexchange\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AF2C7BDC-D0FA-4004-9DCF-A6CD13FBEB14}|SkillsExchange\\SkillsExchange.csproj|solutionrelative:skillsexchange\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF2C7BDC-D0FA-4004-9DCF-A6CD13FBEB14}|SkillsExchange\\SkillsExchange.csproj|c:\\users\\sanjana\\desktop\\btech\\internships\\pi-control\\skillsexchange\\skillsexchange\\migrations\\applicationdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF2C7BDC-D0FA-4004-9DCF-A6CD13FBEB14}|SkillsExchange\\SkillsExchange.csproj|solutionrelative:skillsexchange\\migrations\\applicationdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF2C7BDC-D0FA-4004-9DCF-A6CD13FBEB14}|SkillsExchange\\SkillsExchange.csproj|c:\\users\\sanjana\\desktop\\btech\\internships\\pi-control\\skillsexchange\\skillsexchange\\migrations\\20240831015227_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF2C7BDC-D0FA-4004-9DCF-A6CD13FBEB14}|SkillsExchange\\SkillsExchange.csproj|solutionrelative:skillsexchange\\migrations\\20240831015227_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF2C7BDC-D0FA-4004-9DCF-A6CD13FBEB14}|SkillsExchange\\SkillsExchange.csproj|c:\\users\\sanjana\\desktop\\btech\\internships\\pi-control\\skillsexchange\\skillsexchange\\services\\skillservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF2C7BDC-D0FA-4004-9DCF-A6CD13FBEB14}|SkillsExchange\\SkillsExchange.csproj|solutionrelative:skillsexchange\\services\\skillservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF2C7BDC-D0FA-4004-9DCF-A6CD13FBEB14}|SkillsExchange\\SkillsExchange.csproj|c:\\users\\sanjana\\desktop\\btech\\internships\\pi-control\\skillsexchange\\skillsexchange\\services\\iskillservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF2C7BDC-D0FA-4004-9DCF-A6CD13FBEB14}|SkillsExchange\\SkillsExchange.csproj|solutionrelative:skillsexchange\\services\\iskillservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF2C7BDC-D0FA-4004-9DCF-A6CD13FBEB14}|SkillsExchange\\SkillsExchange.csproj|c:\\users\\sanjana\\desktop\\btech\\internships\\pi-control\\skillsexchange\\skillsexchange\\views\\account\\search.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AF2C7BDC-D0FA-4004-9DCF-A6CD13FBEB14}|SkillsExchange\\SkillsExchange.csproj|solutionrelative:skillsexchange\\views\\account\\search.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF2C7BDC-D0FA-4004-9DCF-A6CD13FBEB14}|SkillsExchange\\SkillsExchange.csproj|c:\\users\\sanjana\\desktop\\btech\\internships\\pi-control\\skillsexchange\\skillsexchange\\views\\account\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF2C7BDC-D0FA-4004-9DCF-A6CD13FBEB14}|SkillsExchange\\SkillsExchange.csproj|solutionrelative:skillsexchange\\views\\account\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF2C7BDC-D0FA-4004-9DCF-A6CD13FBEB14}|SkillsExchange\\SkillsExchange.csproj|c:\\users\\sanjana\\desktop\\btech\\internships\\pi-control\\skillsexchange\\skillsexchange\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AF2C7BDC-D0FA-4004-9DCF-A6CD13FBEB14}|SkillsExchange\\SkillsExchange.csproj|solutionrelative:skillsexchange\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF2C7BDC-D0FA-4004-9DCF-A6CD13FBEB14}|SkillsExchange\\SkillsExchange.csproj|c:\\users\\sanjana\\desktop\\btech\\internships\\pi-control\\skillsexchange\\skillsexchange\\skillsexchange.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{AF2C7BDC-D0FA-4004-9DCF-A6CD13FBEB14}|SkillsExchange\\SkillsExchange.csproj|solutionrelative:skillsexchange\\skillsexchange.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\SkillsExchange\\SkillsExchange\\Program.cs",
+              "RelativeDocumentMoniker": "SkillsExchange\\Program.cs",
+              "ToolTip": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\SkillsExchange\\SkillsExchange\\Program.cs",
+              "RelativeToolTip": "SkillsExchange\\Program.cs",
+              "ViewState": "AgIAAIsAAAAAAAAAAAAgwJ4AAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-30T16:14:12.186Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProfileViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\SkillsExchange\\SkillsExchange\\ViewModels\\ProfileViewModel.cs",
+              "RelativeDocumentMoniker": "SkillsExchange\\ViewModels\\ProfileViewModel.cs",
+              "ToolTip": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\SkillsExchange\\SkillsExchange\\ViewModels\\ProfileViewModel.cs",
+              "RelativeToolTip": "SkillsExchange\\ViewModels\\ProfileViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-30T16:49:33.525Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RegisterViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\SkillsExchange\\SkillsExchange\\ViewModels\\RegisterViewModel.cs",
+              "RelativeDocumentMoniker": "SkillsExchange\\ViewModels\\RegisterViewModel.cs",
+              "ToolTip": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\SkillsExchange\\SkillsExchange\\ViewModels\\RegisterViewModel.cs",
+              "RelativeToolTip": "SkillsExchange\\ViewModels\\RegisterViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-30T16:48:53.927Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RequestViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\SkillsExchange\\SkillsExchange\\ViewModels\\RequestViewModel.cs",
+              "RelativeDocumentMoniker": "SkillsExchange\\ViewModels\\RequestViewModel.cs",
+              "ToolTip": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\SkillsExchange\\SkillsExchange\\ViewModels\\RequestViewModel.cs",
+              "RelativeToolTip": "SkillsExchange\\ViewModels\\RequestViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-30T16:50:31.305Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SearchViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\SkillsExchange\\SkillsExchange\\ViewModels\\SearchViewModel.cs",
+              "RelativeDocumentMoniker": "SkillsExchange\\ViewModels\\SearchViewModel.cs",
+              "ToolTip": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\SkillsExchange\\SkillsExchange\\ViewModels\\SearchViewModel.cs",
+              "RelativeToolTip": "SkillsExchange\\ViewModels\\SearchViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-30T16:50:02.356Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UserViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\SkillsExchange\\SkillsExchange\\ViewModels\\UserViewModel.cs",
+              "RelativeDocumentMoniker": "SkillsExchange\\ViewModels\\UserViewModel.cs",
+              "ToolTip": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\SkillsExchange\\SkillsExchange\\ViewModels\\UserViewModel.cs",
+              "RelativeToolTip": "SkillsExchange\\ViewModels\\UserViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-30T22:57:37.835Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Skill.cs",
+              "DocumentMoniker": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\SkillsExchange\\SkillsExchange\\Models\\Skill.cs",
+              "RelativeDocumentMoniker": "SkillsExchange\\Models\\Skill.cs",
+              "ToolTip": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\SkillsExchange\\SkillsExchange\\Models\\Skill.cs",
+              "RelativeToolTip": "SkillsExchange\\Models\\Skill.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-30T16:17:22.555Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\SkillsExchange\\SkillsExchange\\Models\\User.cs",
+              "RelativeDocumentMoniker": "SkillsExchange\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\SkillsExchange\\SkillsExchange\\Models\\User.cs",
+              "RelativeToolTip": "SkillsExchange\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAmwBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-30T16:16:51.971Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\SkillsExchange\\SkillsExchange\\ViewModels\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "SkillsExchange\\ViewModels\\LoginViewModel.cs",
+              "ToolTip": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\SkillsExchange\\SkillsExchange\\ViewModels\\LoginViewModel.cs",
+              "RelativeToolTip": "SkillsExchange\\ViewModels\\LoginViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-30T16:48:11.866Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\SkillsExchange\\SkillsExchange\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "SkillsExchange\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\SkillsExchange\\SkillsExchange\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "SkillsExchange\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAB+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-30T16:59:40.363Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Profile.cshtml",
+              "DocumentMoniker": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\SkillsExchange\\SkillsExchange\\Views\\Account\\Profile.cshtml",
+              "RelativeDocumentMoniker": "SkillsExchange\\Views\\Account\\Profile.cshtml",
+              "ToolTip": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\SkillsExchange\\SkillsExchange\\Views\\Account\\Profile.cshtml",
+              "RelativeToolTip": "SkillsExchange\\Views\\Account\\Profile.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-08-30T16:41:33.832Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "SkillRequest.cs",
+              "DocumentMoniker": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\SkillsExchange\\SkillsExchange\\Models\\SkillRequest.cs",
+              "RelativeDocumentMoniker": "SkillsExchange\\Models\\SkillRequest.cs",
+              "ToolTip": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\SkillsExchange\\SkillsExchange\\Models\\SkillRequest.cs",
+              "RelativeToolTip": "SkillsExchange\\Models\\SkillRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-30T16:17:47.227Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Request.cshtml",
+              "DocumentMoniker": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\SkillsExchange\\SkillsExchange\\Views\\Account\\Request.cshtml",
+              "RelativeDocumentMoniker": "SkillsExchange\\Views\\Account\\Request.cshtml",
+              "ToolTip": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\SkillsExchange\\SkillsExchange\\Views\\Account\\Request.cshtml",
+              "RelativeToolTip": "SkillsExchange\\Views\\Account\\Request.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-08-30T16:42:27.801Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\SkillsExchange\\SkillsExchange\\appsettings.json",
+              "RelativeDocumentMoniker": "SkillsExchange\\appsettings.json",
+              "ToolTip": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\SkillsExchange\\SkillsExchange\\appsettings.json",
+              "RelativeToolTip": "SkillsExchange\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2024-08-30T16:06:51.025Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\SkillsExchange\\SkillsExchange\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "SkillsExchange\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\SkillsExchange\\SkillsExchange\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "SkillsExchange\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAgwB4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-30T16:43:52.877Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\SkillsExchange\\SkillsExchange\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "SkillsExchange\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\SkillsExchange\\SkillsExchange\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "SkillsExchange\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAQwA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-08-30T22:46:36.249Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\SkillsExchange\\SkillsExchange\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "SkillsExchange\\Views\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\SkillsExchange\\SkillsExchange\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "SkillsExchange\\Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-08-30T16:39:06.44Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\SkillsExchange\\SkillsExchange\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "SkillsExchange\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\SkillsExchange\\SkillsExchange\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "SkillsExchange\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-08-30T22:46:44.478Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\SkillsExchange\\SkillsExchange\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "SkillsExchange\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\SkillsExchange\\SkillsExchange\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "SkillsExchange\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAYwCEAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-30T16:18:19.808Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\SkillsExchange\\SkillsExchange\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "SkillsExchange\\Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\SkillsExchange\\SkillsExchange\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "SkillsExchange\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-08-30T16:40:36.597Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ApplicationDbContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\SkillsExchange\\SkillsExchange\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "SkillsExchange\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\SkillsExchange\\SkillsExchange\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "RelativeToolTip": "SkillsExchange\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "ViewState": "AgIAAOQAAAAAAAAAAAAswGEBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-31T05:41:03.047Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "20240831015227_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\SkillsExchange\\SkillsExchange\\Migrations\\20240831015227_InitialCreate.cs",
+              "RelativeDocumentMoniker": "SkillsExchange\\Migrations\\20240831015227_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\SkillsExchange\\SkillsExchange\\Migrations\\20240831015227_InitialCreate.cs",
+              "RelativeToolTip": "SkillsExchange\\Migrations\\20240831015227_InitialCreate.cs",
+              "ViewState": "AgIAAAUBAAAAAAAAAAAkwCMBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-31T01:52:27.344Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "SkillService.cs",
+              "DocumentMoniker": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\SkillsExchange\\SkillsExchange\\Services\\SkillService.cs",
+              "RelativeDocumentMoniker": "SkillsExchange\\Services\\SkillService.cs",
+              "ToolTip": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\SkillsExchange\\SkillsExchange\\Services\\SkillService.cs",
+              "RelativeToolTip": "SkillsExchange\\Services\\SkillService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-30T17:11:32.792Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ISkillService.cs",
+              "DocumentMoniker": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\SkillsExchange\\SkillsExchange\\Services\\ISkillService.cs",
+              "RelativeDocumentMoniker": "SkillsExchange\\Services\\ISkillService.cs",
+              "ToolTip": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\SkillsExchange\\SkillsExchange\\Services\\ISkillService.cs",
+              "RelativeToolTip": "SkillsExchange\\Services\\ISkillService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-30T17:11:02.067Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Search.cshtml",
+              "DocumentMoniker": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\SkillsExchange\\SkillsExchange\\Views\\Account\\Search.cshtml",
+              "RelativeDocumentMoniker": "SkillsExchange\\Views\\Account\\Search.cshtml",
+              "ToolTip": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\SkillsExchange\\SkillsExchange\\Views\\Account\\Search.cshtml",
+              "RelativeToolTip": "SkillsExchange\\Views\\Account\\Search.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-08-30T16:42:02.089Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\SkillsExchange\\SkillsExchange\\Views\\Account\\HomeController.cs",
+              "RelativeDocumentMoniker": "SkillsExchange\\Views\\Account\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\SkillsExchange\\SkillsExchange\\Views\\Account\\HomeController.cs",
+              "RelativeToolTip": "SkillsExchange\\Views\\Account\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-30T16:35:37.459Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "_LoginPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\SkillsExchange\\SkillsExchange\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeDocumentMoniker": "SkillsExchange\\Views\\Shared\\_LoginPartial.cshtml",
+              "ToolTip": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\SkillsExchange\\SkillsExchange\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeToolTip": "SkillsExchange\\Views\\Shared\\_LoginPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-08-30T22:46:42.76Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "SkillsExchange.csproj",
+              "DocumentMoniker": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\SkillsExchange\\SkillsExchange\\SkillsExchange.csproj",
+              "RelativeDocumentMoniker": "SkillsExchange\\SkillsExchange.csproj",
+              "ToolTip": "C:\\Users\\Sanjana\\Desktop\\btech\\INTERNSHIPS\\Pi-Control\\SkillsExchange\\SkillsExchange\\SkillsExchange.csproj",
+              "RelativeToolTip": "SkillsExchange\\SkillsExchange.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2024-08-30T16:21:50.966Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

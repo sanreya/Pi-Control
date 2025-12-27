@@ -1,0 +1,35 @@
+﻿@model SkillExchange2.Models.ProfileModel
+
+<div>
+    <h2>Profile Page</h2>
+    <p><strong>User Name:</strong> @Model.UserName</p>
+    <p><strong>Email:</strong> @Model.Email</p>
+
+    <h3>User Skills</h3>
+    <ul>
+        @foreach (var skill in Model.UserSkills)
+        {
+            <li>@skill</li>
+        }
+    </ul>
+
+    <h3>Required Skills</h3>
+    <ul>
+        @foreach (var skill in Model.RequiredSkills)
+        {
+            <li>@skill</li>
+        }
+    </ul>
+
+    <form asp-action="AddUserSkill" method="post">
+        <input type="hidden" name="userId" value="@Model.UserId" />
+        <input type="text" name="skillName" placeholder="Add a user skill" />
+        <button type="submit">Add User Skill</button>
+    </form>
+
+    <form asp-action="AddRequiredSkill" method="post">
+        <input type="hidden" name="userId" value="@Model.UserId" />
+        <input type="text" name="skillName" placeholder="Add a required skill" />
+        <button type="submit">Add Required Skill</button>
+    </form>
+</div>

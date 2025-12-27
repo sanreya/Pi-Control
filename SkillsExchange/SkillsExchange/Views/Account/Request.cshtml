@@ -1,0 +1,21 @@
+﻿@model SkillsExchange.Models.RequestViewModel
+
+@{
+    ViewData["Title"] = "Request Skill";
+}
+
+<h2>@ViewData["Title"]</h2>
+
+<form asp-action="Request" method="post">
+    <div class="form-group">
+        <label asp-for="RecipientUsername"></label>
+        <input asp-for="RecipientUsername" class="form-control" />
+        <span asp-validation-for="RecipientUsername" class="text-danger"></span>
+    </div>
+    <div class="form-group">
+        <label asp-for="SkillRequested"></label>
+        <input asp-for="SkillRequested" class="form-control" />
+        <span asp-validation-for="SkillRequested" class="text-danger"></span>
+    </div>
+    <button type="submit" class="btn btn-primary">Send Request</button>
+</form>

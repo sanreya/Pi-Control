@@ -1,0 +1,30 @@
+﻿@model SkillsExchange.Models.SearchViewModel
+
+@{
+    ViewData["Title"] = "Search";
+}
+
+<h2>@ViewData["Title"]</h2>
+
+<form asp-action="Search" method="get">
+    <div class="form-group">
+        <label for="skill">Search by Skill</label>
+        <input type="text" id="skill" name="skill" class="form-control" />
+    </div>
+    <button type="submit" class="btn btn-primary">Search</button>
+</form>
+
+@if (Model.Users != null)
+{
+    <h3>Results:</h3>
+    @foreach (var user in Model.Users)
+    {
+        <p>@user.Username</p>
+        <ul>
+            @foreach (var skill in user.Skills)
+            {
+                <li>@skill</li>
+            }
+        </ul>
+    }
+}
